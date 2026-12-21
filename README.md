@@ -35,6 +35,7 @@ git clone https://github.com/joaneeet7/codigo-claude-developer-foundations.git
 - [Claude Code](https://code.claude.com) instalado y con sesión iniciada (plan de pago de Claude o cuenta de la Claude Console).
 - Python 3.11 o superior (el paquete `mcp` no funciona con versiones anteriores).
 - Una clave de la API de Claude para las prácticas que llaman a la API. Las llamadas consumen créditos: unos céntimos por práctica.
+- Los comandos son para macOS y Linux. En Windows, usa [WSL](https://learn.microsoft.com/windows/wsl/install): dentro de WSL funcionan igual.
 
 ## Autor
 
