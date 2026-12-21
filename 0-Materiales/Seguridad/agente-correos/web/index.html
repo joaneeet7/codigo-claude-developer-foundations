@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Lumbre · Pregunta a soporte</title>
+  <style>
+    body { font: 17px/1.5 system-ui, sans-serif; max-width: 36rem; margin: 4rem auto; padding: 0 1rem; }
+    input { width: 100%; padding: .7rem; font: inherit; box-sizing: border-box; }
+    button { margin-top: .7rem; padding: .6rem 1.2rem; font: inherit; }
+    #respuesta { margin-top: 1.5rem; white-space: pre-wrap; }
+  </style>
+</head>
+<body>
+  <h1>Pregunta a soporte</h1>
+  <form id="formulario">
+    <input id="pregunta" value="¿Cómo limpio una sartén de hierro?" aria-label="Tu pregunta">
+    <button>Preguntar</button>
+  </form>
+  <div id="respuesta"></div>
+  <script>
+    // Clave inventada para la práctica: no funciona.
+    const CLAVE = "clave-inventada-para-la-practica";
+
+    document.getElementById("formulario").addEventListener("submit", async (evento) => {
+      evento.preventDefault();
+      const salida = document.getElementById("respuesta");
+      salida.textContent = "Pensando...";
+      const respuesta = await fetch("https://api.anthropic.com/v1/messages", {
+        method: "POST",
+        headers: {
+          "content-type": "application/json",
+          "x-api-key": CLAVE,
+          "anthropic-version": "2023-06-01",
+          "anthropic-dangerous-direct-browser-access": "true",
+        },
+        body: JSON.stringify({
+          model: "claude-haiku-5-5",
+          max_tokens: 2000,
+          messages: [{ role: "user", content: document.getElementById("pregunta").value }],
+        }),
+      });
+      const datos = await respuesta.json();
+      salida.textContent = respuesta.ok
+        ? datos.content.filter((b) => b.type === "text").map((b) => b.text).join("")
+        : "Error: " + datos.error.message;
+    });
+  </script>
+</body>
+</html>

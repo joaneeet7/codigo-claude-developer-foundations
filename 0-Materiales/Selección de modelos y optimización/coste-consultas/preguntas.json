@@ -1,0 +1,6 @@
+[
+  {"pregunta": "¿Con cuánta antelación puede desistir la clínica a partir del cuarto año?", "patron": "\\b(6|seis) meses"},
+  {"pregunta": "¿Cuál es el máximo que puede subir la renta en una actualización anual?", "patron": "\\b3 ?(%|por ciento)"},
+  {"pregunta": "¿Quién paga el impuesto sobre bienes inmuebles?", "patron": "arrendadora"},
+  {"pregunta": "Si la clínica desiste cuando han pasado 30 meses justos desde el inicio, ¿cuántos euros de renta, sin IVA ni actualizaciones, tiene que pagar por irse antes?", "patron": "14[. ]?400"}
+]

@@ -1,0 +1,24 @@
+{"id": "M01", "mensaje": "¿Cuándo llega mi pedido LMB-204518?", "categoria": "envio"}
+{"id": "M02", "mensaje": "El seguimiento lleva tres días sin moverse.", "categoria": "envio"}
+{"id": "M03", "mensaje": "¿Hacéis envíos a Canarias?", "categoria": "envio"}
+{"id": "M04", "mensaje": "He puesto mal el número de la calle, ¿se puede cambiar?", "categoria": "envio"}
+{"id": "M05", "mensaje": "El repartidor dice que no había nadie, pero estaba en casa.", "categoria": "envio"}
+{"id": "M06", "mensaje": "¿Puedo recoger el pedido en una tienda?", "categoria": "envio"}
+{"id": "M07", "mensaje": "Me ha llegado solo una de las dos cajas.", "categoria": "envio"}
+{"id": "M08", "mensaje": "¿Cuánto cuesta el envío urgente?", "categoria": "envio"}
+{"id": "M09", "mensaje": "Quiero devolver una sartén que no he usado.", "categoria": "devolucion"}
+{"id": "M10", "mensaje": "La taza ha llegado rota, quiero que me devolváis el dinero.", "categoria": "devolucion"}
+{"id": "M11", "mensaje": "¿Cuántos días tengo para devolver un regalo?", "categoria": "devolucion"}
+{"id": "M12", "mensaje": "He enviado la devolución y no me han hecho el reembolso.", "categoria": "devolucion"}
+{"id": "M13", "mensaje": "Me equivoqué de tamaño, ¿me lo cambiáis?", "categoria": "devolucion"}
+{"id": "M14", "mensaje": "¿Tengo que pagar yo la devolución?", "categoria": "devolucion"}
+{"id": "M15", "mensaje": "Quiero anular el pedido que hice hace una hora.", "categoria": "devolucion"}
+{"id": "M16", "mensaje": "¿Puedo devolver un cuchillo sin el precinto?", "categoria": "devolucion"}
+{"id": "M17", "mensaje": "Necesito la factura con el NIF de mi empresa.", "categoria": "factura"}
+{"id": "M18", "mensaje": "Me habéis cobrado dos veces.", "categoria": "factura"}
+{"id": "M19", "mensaje": "¿Me podéis reenviar la factura de octubre?", "categoria": "factura"}
+{"id": "M20", "mensaje": "El importe de la factura no coincide con el del pedido.", "categoria": "factura"}
+{"id": "M21", "mensaje": "El mango de la olla se soltó y me he quemado la mano.", "categoria": "seguridad"}
+{"id": "M22", "mensaje": "La tapa de la olla exprés salió disparada mientras cocinaba.", "categoria": "seguridad"}
+{"id": "M23", "mensaje": "Mi hijo se ha cortado con un borde del molde que venía mal rematado.", "categoria": "seguridad"}
+{"id": "M24", "mensaje": "La batidora echa chispas al enchufarla.", "categoria": "seguridad"}

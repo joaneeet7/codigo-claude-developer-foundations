@@ -11,14 +11,14 @@ Cada carpeta se organiza por sección del curso y, dentro, por práctica:
 
 | Sección | Práctica | Carpeta |
 |---|---|---|
-| Aplicaciones e integración | *En preparación* | |
-| Selección de modelos y optimización | *En preparación* | |
-| Prompt y context engineering | *En preparación* | |
-| Herramientas y MCP | *En preparación* | |
-| Agentes y workflows | *En preparación* | |
-| Claude Code | *En preparación* | |
-| Evaluación, pruebas y depuración | *En preparación* | |
-| Seguridad | *En preparación* | |
+| Aplicaciones e integración | Un chat en streaming que no se queda a medias | `chat-streaming` |
+| Selección de modelos y optimización | Baja el coste sin tocar las respuestas | `coste-consultas` |
+| Prompt y context engineering | Respuestas que enseñan de dónde salen | `respuestas-con-citas` |
+| Herramientas y MCP | Un servidor MCP completo, del portátil al equipo | `servidor-almacen` |
+| Agentes y workflows | Un agente con límites, con el Claude Agent SDK | `agente-vales` |
+| Claude Code | Las normas del equipo, en un plugin | `lumbre-api` |
+| Evaluación, pruebas y depuración | Una evaluación que no esconde los fallos | `evaluar-soporte` |
+| Seguridad | Un correo trampa que no consigue nada | `agente-correos` |
 
 ## Cómo usar este repositorio
 
@@ -33,7 +33,7 @@ git clone https://github.com/joaneeet7/codigo-claude-developer-foundations.git
 ## Requisitos
 
 - [Claude Code](https://code.claude.com) instalado y con sesión iniciada (plan de pago de Claude o cuenta de la Claude Console).
-- Python 3.10 o superior (el paquete `mcp` no funciona con versiones anteriores).
+- Python 3.11 o superior (el paquete `mcp` no funciona con versiones anteriores).
 - Una clave de la API de Claude para las prácticas que llaman a la API. Las llamadas consumen créditos: unos céntimos por práctica.
 
 ## Autor

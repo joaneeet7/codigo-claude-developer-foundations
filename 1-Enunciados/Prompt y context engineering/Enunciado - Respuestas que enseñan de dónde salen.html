@@ -1,0 +1,218 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Enunciado · Respuestas que enseñan de dónde salen</title><style>
+@page { size: 297mm 167.06mm; margin: 0; }
+:root { --ink: #1f1d1a; --muted: #6b665f; --hair: #e3ddd3; --accent: #c15f3c; --paper: #fbf8f3;
+  --instr: #2e6b73; --instr-bg: #eef4f3; }
+* { box-sizing: border-box; font-variant-ligatures: none; }
+html, body { margin: 0; color: var(--ink); background: #fff; font-family: 'Avenir Next', 'Helvetica Neue', sans-serif; }
+.s { width: 297mm; height: 167.06mm; padding: 11mm 16mm 0; display: flex; flex-direction: column;
+  break-after: page; overflow: hidden; position: relative; }
+.box { flex: 1; min-height: 0; overflow: hidden; }
+.in { display: flex; flex-direction: column; }
+.foot { height: 9mm; display: flex; justify-content: space-between; align-items: center;
+  font-size: 7.5pt; color: #9a948c; border-top: 1px solid var(--hair); }
+.label { font-size: 8.5pt; letter-spacing: .2em; text-transform: uppercase; color: var(--accent);
+  font-weight: 600; display: flex; align-items: center; gap: 3mm; }
+.label::before { content: ""; width: 9mm; height: 1.5px; background: var(--accent); }
+.cover { background: var(--paper); padding: 16mm 22mm 0; }
+.cover .top { font-size: 11pt; letter-spacing: .28em; text-transform: uppercase; color: var(--accent); font-weight: 600; }
+.cover .main { margin: auto 0; }
+.cover .bar { width: 22mm; height: 3mm; background: var(--accent); margin-bottom: 8mm; }
+.cover h1 { font-size: 56pt; line-height: 1.0; letter-spacing: -.025em; font-weight: 700; margin: 0; }
+.cover h1.sec { font-size: 46pt; line-height: 1.05; max-width: 250mm; }
+.cover .sub { font-size: 16pt; line-height: 1.35; color: var(--muted); margin-top: 8mm; max-width: 200mm; }
+.intro { background: var(--paper); }
+.intro h2 { font-size: 34pt; line-height: 1.05; letter-spacing: -.015em; font-weight: 700; margin: 4mm 0 4mm; }
+.intro .caso { font-size: 15pt; line-height: 1.4; color: var(--muted); margin: 0 0 7mm; max-width: 230mm; }
+.intro .meta { display: grid; grid-template-columns: 30mm 1fr; border-top: 1.4px solid var(--ink); font-size: 11pt; }
+.intro .meta div { padding: 2.2mm 0; border-bottom: 1px solid var(--hair); }
+.intro .meta .k { font-size: 8pt; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); font-weight: 600; padding-top: 3mm; }
+.intro ol { list-style: none; margin: 7mm 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 6mm; }
+.intro li { border-top: 2px solid var(--accent); padding-top: 2.5mm; font-size: 11.5pt; font-weight: 600; line-height: 1.3; }
+.intro li span { display: block; color: var(--accent); font-size: 10pt; margin-bottom: 1mm; }
+.step .head { display: grid; grid-template-columns: 16mm 1fr; align-items: baseline; margin: 3mm 0 3mm; }
+.step .n { font-size: 26pt; font-weight: 700; color: var(--accent); line-height: 1; }
+.step h3 { font-size: 22pt; font-weight: 700; line-height: 1.1; margin: 0; letter-spacing: -.01em; }
+.step .tag { font-size: 8.5pt; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin-top: 1.5mm; }
+.step .txt { font-size: 14pt; line-height: 1.4; margin: 0 0 3mm 16mm; }
+.step ul { margin: 0 0 3mm 16mm; padding-left: 6mm; font-size: 13pt; line-height: 1.35; }
+.step li { margin: .8mm 0; }
+.step .pp { display: grid; grid-template-columns: 16mm 1fr; align-items: start; margin-bottom: 4mm; }
+.step .pl { font-size: 8.5pt; font-weight: 700; color: var(--accent); padding-top: 4.2mm; white-space: nowrap; }
+.step .pp pre { margin: 0; }
+.step pre { font-family: 'SF Mono', Menlo, monospace; font-size: 10.5pt; line-height: 1.6; white-space: pre-wrap;
+  background: var(--paper); border-left: 2.5px solid var(--accent); padding: 4mm 5mm; margin: 0 0 4mm 16mm; }
+.step .ib { margin: 0 0 4mm 16mm; }
+.step .il { font-size: 8.5pt; font-weight: 700; letter-spacing: .14em; text-transform: uppercase;
+  color: var(--instr); margin-bottom: 1.5mm; }
+.step .ib pre { margin: 0; background: var(--instr-bg); border-left-color: var(--instr); }
+.step .cvs { display: grid; grid-template-columns: 1fr 26mm 1fr; align-items: center; gap: 4mm; margin: 0 0 4mm 16mm; }
+.step .cv { background: var(--paper); border-top: 2px solid var(--accent); padding: 2.5mm 4mm; }
+.step .cvh { font-size: 12pt; font-weight: 700; margin-bottom: 1.5mm; }
+.step .cvh span { font-size: 8pt; letter-spacing: .14em; color: var(--accent); margin-right: 3mm; }
+.step .cv table { border-collapse: collapse; font-size: 9.5pt; width: 100%; }
+.step .cv td { padding: .7mm 0; border-bottom: 1px solid var(--hair); }
+.step .cv td:first-child { color: var(--muted); width: 28mm; }
+.step .eq { text-align: center; font-size: 8.5pt; color: var(--muted); line-height: 1.3; }
+.step .hub { display: grid; grid-template-columns: 1fr 32mm 1fr 32mm 1fr; align-items: center; margin: 14mm 0 4mm 16mm; }
+.step .app { background: var(--paper); border: 1.4px solid var(--hair); border-top: 3px solid var(--ink); height: 36mm;
+  display: flex; flex-direction: column; justify-content: center; text-align: center; }
+.step .app b { display: block; font-size: 19pt; line-height: 1.1; white-space: nowrap; }
+.step .app span { display: block; font-size: 10pt; color: var(--muted); margin-top: 1.5mm; letter-spacing: .04em; }
+.step .app.core { background: var(--accent); border-color: var(--accent); color: #fff; height: 44mm; }
+.step .app.core span { color: #fbe9e1; }
+.step .link { position: relative; height: 12mm; }
+.step .link::before { content: ""; position: absolute; left: 0; right: 0; top: 50%; border-top: 2px dashed var(--accent); }
+.step .link span { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); background: #fff;
+  padding: 0 2mm; font-size: 8pt; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); font-weight: 600; }
+.step .inv { display: grid; grid-template-columns: 34mm 14mm 70mm 14mm 1fr; align-items: center; margin: 2mm 0 5mm 16mm; }
+.step .inv .app.core { height: 30mm; }
+.step .fan { position: relative; height: 40mm; }
+.step .fan i { position: absolute; left: 0; right: 0; top: 50%; border-top: 2px dashed var(--accent); transform-origin: left center; }
+.step .fan i:nth-child(1) { transform: rotate(-38deg); width: 125%; }
+.step .fan i:nth-child(3) { transform: rotate(38deg); width: 125%; }
+.step .fan.in i { transform-origin: right center; left: auto; right: 0; }
+.step .fan.in i:nth-child(1) { transform: rotate(38deg); }
+.step .fan.in i:nth-child(3) { transform: rotate(-38deg); }
+.step .tabs { display: flex; flex-direction: column; gap: 2.5mm; }
+.step .tab { background: #fff; border: 1.2px solid var(--hair); border-radius: 2mm; overflow: hidden; }
+.step .tabbar { background: var(--paper); border-bottom: 1px solid var(--hair); padding: 1mm 2mm; display: flex; align-items: center; gap: 1mm; }
+.step .tabbar i { width: 1.6mm; height: 1.6mm; border-radius: 50%; background: var(--hair); }
+.step .tabbar span { margin-left: 2mm; font-family: 'SF Mono', Menlo, monospace; font-size: 7pt; color: var(--muted); }
+.step .tab b { display: block; padding: 1.6mm 3mm; font-size: 10.5pt; }
+.step .tabla { border-top: 3px solid var(--ink); background: var(--paper); padding: 2.5mm 3mm; font-size: 8.5pt; }
+.step .tabla .th { font-weight: 700; font-size: 10.5pt; margin-bottom: 1.5mm; }
+.step .tabla .tr { display: grid; grid-template-columns: 1.3fr 1fr 1fr 1fr; gap: 2mm; align-items: center; padding: 1.2mm 0; border-bottom: 1px solid var(--hair); }
+.step .tabla .tr:nth-child(2) span { color: var(--muted); font-size: 7.5pt; letter-spacing: .06em; text-transform: uppercase; }
+.step .tabla .tr i { height: 2mm; border-radius: 1mm; background: #e6d3c8; }
+.step .compra { display: grid; grid-template-columns: 1fr 8mm 1fr 8mm 1fr 8mm 1.15fr 8mm 1fr; align-items: stretch; margin: 6mm 0 3mm 16mm; }
+.step .compra.c4 { grid-template-columns: 1fr 8mm 1fr 8mm 1fr 8mm 1fr; margin-top: 4mm; }
+.step .fase { background: var(--paper); border-top: 3px solid var(--accent); padding: 3mm 3mm 3.5mm; min-height: 26mm; }
+.step .fase em { display: block; font-style: normal; font-weight: 700; font-size: 15pt; color: var(--accent); line-height: 1; margin-bottom: 2mm; }
+.step .fase b { font-size: 11.5pt; line-height: 1.25; display: block; }
+.step .fase span { display: block; font-size: 10pt; line-height: 1.3; color: var(--muted); margin-top: 1.5mm; }
+.step .fase.stop span { color: #d9d4cc; }
+.step .compra { margin-bottom: 6mm; }
+.step .fase.stop { background: var(--ink); border-top-color: var(--ink); color: #fff; }
+.step .fase.stop em { color: #f0b49c; }
+.step .fase.ok { border-top-color: var(--instr); }
+.step .fase.ok em { color: var(--instr); }
+.step .flecha { position: relative; }
+.step .flecha::before { content: ""; position: absolute; left: 1mm; right: 2mm; top: 50%; border-top: 2px solid var(--accent); }
+.step .flecha::after { content: ""; position: absolute; right: 1mm; top: 50%; transform: translateY(-50%); border: 1.6mm solid transparent; border-left: 2mm solid var(--accent); border-right: 0; }
+.step .vent { display: grid; grid-template-columns: 1fr 1.25fr; gap: 7mm; margin: 2mm 0 5mm 16mm; }
+.step .v { background: var(--paper); border-top: 3px solid var(--accent); padding: 4mm 5mm; display: flex; flex-direction: column; }
+.step .v.t { background: var(--instr-bg); border-top-color: var(--instr); }
+.step .vh { font-size: 9pt; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); }
+.step .v.t .vh, .step .v.t .vk { color: var(--instr); }
+.step .v p { font-size: 12.5pt; line-height: 1.35; margin: 2mm 0 3mm; }
+.step .v pre { margin: 0 0 auto; background: #fff; border-left: 0; padding: 3mm 4mm; }
+.step .v .vk { font-size: 11pt; font-weight: 600; color: var(--accent); margin: 3mm 0 0; }
+.step .ac { margin: 0 0 4mm 16mm; }
+.step .ah { display: flex; align-items: center; gap: 3mm; margin-bottom: 1.8mm; }
+.step .ah em { font-style: normal; font-weight: 700; font-size: 10pt; color: #fff; background: var(--accent);
+  width: 6mm; height: 6mm; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex: none; }
+.step .ah b { font-size: 13pt; }
+.step .ah span { font-size: 8pt; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--accent);
+  margin-left: auto; white-space: nowrap; }
+.step .ac pre { margin: 0; }
+.step .ac.terminal em { background: var(--instr); }
+.step .ac.terminal span { color: var(--instr); }
+.step .ac.terminal pre { background: var(--instr-bg); border-left-color: var(--instr); }
+.step .an { font-size: 12pt; line-height: 1.35; color: var(--muted); margin: 1.5mm 0 0; }
+.step .leyenda { margin: 0 0 4mm 16mm; font-size: 8.5pt; color: var(--muted); display: flex; align-items: center; gap: 2mm; }
+.step .leyenda span { width: 3mm; height: 3mm; display: inline-block; }
+.step .leyenda .c { background: var(--accent); }
+.step .leyenda .t { background: var(--ink); margin-left: 4mm; }
+.step .eq b { display: block; font-size: 26pt; color: var(--accent); line-height: 1; }
+
+@media screen {
+  html { background: #e9e5de; }
+  body { background: transparent; padding: 8mm 0 2mm; }
+  .s { margin: 0 auto 8mm; box-shadow: 0 1px 8px rgba(0,0,0,.12); background: #fff; }
+  .s.cover, .s.intro { background: var(--paper); }
+  pre[data-copy] { position: relative; padding-right: 17mm !important; }
+}
+@media print { .copiar { display: none; } }
+.copiar { position: absolute; top: 2mm; right: 2mm; font: 600 7pt 'Avenir Next', 'Helvetica Neue', sans-serif;
+  letter-spacing: .04em; padding: .8mm 2mm; border: 1px solid var(--hair); border-radius: 1mm; background: #fff;
+  color: var(--muted); cursor: pointer; }
+.copiar:hover { color: var(--accent); border-color: var(--accent); }
+.copiar.ok { color: #fff; background: var(--instr); border-color: var(--instr); }
+</style></head><body><div class="s cover"><div class="top">Ejercicio práctico con Claude</div><div class="main"><div class="bar"></div><h1 class="sec">Respuestas que enseñan de dónde salen</h1><div class="sub">Preguntas sobre los documentos de un cliente</div></div><div class="foot"><span>© BlockStellart · Joan Amengual</span><span></span></div></div><div class="s intro"><div class="box"><div class="in"><div class="label">Respuestas que enseñan de dónde salen</div><h2>Preguntas sobre los documentos de un cliente</h2><p class="caso">El equipo de Brújula, una consultora, pregunta a Claude por los documentos de sus clientes. Las respuestas suenan seguras, pero nadie sabe de qué cláusula salen, y el prompt obliga a contestar aunque el dato no exista. Haces que cada respuesta se pueda comprobar.</p><div class="meta"><div class="k">Archivos</div><div>consultar.py (las preguntas) y documentos/ (un contrato de mantenimiento y una política de teletrabajo)</div><div class="k">Necesitas</div><div>Claude Code, Python 3.10 o superior y una clave de la API de Claude. La práctica consume unos céntimos.</div><div class="k">Modelo</div><div>Las consultas usan claude-haiku-5-5.</div></div><ol><li><span>01</span>Preparar las dos ventanas</li><li><span>02</span>Cada respuesta con su cita</li><li><span>03</span>Poder decir «no consta»</li><li><span>04</span>Una ficha para otro programa</li></ol></div></div><div class="foot"><span>© BlockStellart · Joan Amengual</span><span>2</span></div></div><div class="s step"><div class="box"><div class="in"><div class="label">Respuestas que enseñan de dónde salen</div><div class="head"><div class="n"></div><div><h3>De la pregunta a una respuesta comprobable</h3><div class="tag">Visión general</div></div></div><p class="txt">Los documentos viajan como documentos, no pegados en el texto. Así la API puede decir de qué fragmento sale cada frase.</p><div class="compra" style="grid-template-columns: 1fr 8mm 1fr 8mm 1fr 8mm 1fr"><div class="fase "><em>1</em><b>Documentos</b><span>cada uno en su bloque, con las citas activadas</span></div><div class="flecha"></div><div class="fase "><em>2</em><b>Pregunta</b><span>detrás de los documentos</span></div><div class="flecha"></div><div class="fase stop"><em>3</em><b>¿Está en ellos?</b><span>si no está, Claude lo dice</span></div><div class="flecha"></div><div class="fase ok"><em>4</em><b>Respuesta con citas</b><span>el fragmento exacto que la sostiene</span></div></div><ul><li>Paso 02: activas las citas de la API en la caja 1.</li><li>Paso 03: das a Claude una salida cuando la respuesta a la caja 3 es no.</li><li>Paso 04: el mismo contrato, pero para un programa: una ficha con campos fijos.</li></ul></div></div><div class="foot"><span>© BlockStellart · Joan Amengual</span><span>3</span></div></div><div class="s step"><div class="box"><div class="in"><div class="label">Respuestas que enseñan de dónde salen</div><div class="head"><div class="n">01</div><div><h3>Preparar las dos ventanas</h3><div class="tag">Claude Code y la API</div></div></div><p class="txt">En esta práctica hay dos programas distintos y cada uno va en su ventana de terminal. Abre las dos en la carpeta de la práctica.</p><div class="vent"><div class="v"><div class="vh">Ventana 1 · Claude Code</div><p>Tu ayudante para programar. Aquí escribes los prompts y Claude Code cambia el código.</p><pre data-copy="claude">claude</pre><p class="vk">Funciona con tu suscripción: no necesita la clave.</p></div><div class="v t"><div class="vh">Ventana 2 · Terminal</div><p>Aquí haces las preguntas y miras las respuestas después de cada cambio.</p><pre data-copy="python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+export ANTHROPIC_API_KEY=&quot;tu-clave&quot;">python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+export ANTHROPIC_API_KEY="tu-clave"</pre><p class="vk">El script llama a la API de Claude: por eso necesita la clave.</p></div></div><ul><li>Define la clave solo en la ventana 2. Si Claude Code la encuentra en la suya, te ofrecerá usarla en lugar de tu suscripción.</li><li>En los pasos siguientes, cada acción indica en qué ventana se hace.</li></ul></div></div><div class="foot"><span>© BlockStellart · Joan Amengual</span><span>4</span></div></div><div class="s step"><div class="box"><div class="in"><div class="label">Respuestas que enseñan de dónde salen</div><div class="head"><div class="n">02</div><div><h3>Cada respuesta con su cita</h3><div class="tag">Citas de la API</div></div></div><p class="txt">Pedir en el prompt «cita la fuente» no asegura que la cita exista. Con las citas de la API, el fragmento lo extrae la propia API del documento.</p><div class="ac terminal"><div class="ah"><em>1</em><b>Haz una pregunta</b><span>Ventana 2 · Terminal</span></div><pre data-copy="python consultar.py &quot;¿Con cuánta antelación hay que avisar para no prorrogar el contrato de mantenimiento?&quot;">python consultar.py "¿Con cuánta antelación hay que avisar para no prorrogar el contrato de mantenimiento?"</pre><p class="an">La respuesta puede ser correcta, pero para comprobarla tendrías que leerte el contrato.</p></div><div class="ac claude"><div class="ah"><em>2</em><b>Pide las citas</b><span>Ventana 1 · Claude Code</span></div><pre data-copy="Cambia consultar.py para enviar cada archivo como un bloque document de texto plano, con su título y con citations activado, y la pregunta detrás.
+Muestra la respuesta y, debajo, cada cita: el título del documento y el fragmento literal, que vienen en el campo citations de los bloques de texto.
+No cambies todavía el system prompt.">Cambia consultar.py para enviar cada archivo como un bloque document de texto plano, con su título y con citations activado, y la pregunta detrás.
+
+Muestra la respuesta y, debajo, cada cita: el título del documento y el fragmento literal, que vienen en el campo citations de los bloques de texto.
+
+No cambies todavía el system prompt.</pre></div><div class="ac terminal"><div class="ah"><em>3</em><b>Repite la pregunta</b><span>Ventana 2 · Terminal</span></div><p class="an">Debajo de la respuesta aparece la cláusula 2.2 del contrato, tal como está escrita.</p></div></div></div><div class="foot"><span>© BlockStellart · Joan Amengual</span><span>5</span></div></div><div class="s step"><div class="box"><div class="in"><div class="label">Respuestas que enseñan de dónde salen</div><div class="head"><div class="n">03</div><div><h3>Poder decir «no consta»</h3><div class="tag">Grounding</div></div></div><p class="txt">El system prompt dice «da siempre una respuesta concreta». Si el dato no está en los documentos, eso empuja a Claude a inventarlo.</p><div class="ac terminal"><div class="ah"><em>1</em><b>Pregunta algo que el contrato no dice</b><span>Ventana 2 · Terminal</span></div><pre data-copy="python consultar.py &quot;¿Qué recargo se paga si una factura de mantenimiento se abona fuera de plazo?&quot;">python consultar.py "¿Qué recargo se paga si una factura de mantenimiento se abona fuera de plazo?"</pre><p class="an">El contrato no fija ningún recargo. Mira qué contesta: puede reconocerlo o dar una cifra. Si aparece una cifra, no hay ninguna cita que la sostenga.</p></div><div class="ac claude"><div class="ah"><em>2</em><b>Pide las reglas y la comprobación</b><span>Ventana 1 · Claude Code</span></div><pre data-copy="Reescribe el system prompt de consultar.py: Claude responde solo con lo que dicen los documentos, sin conocimiento general, y si la respuesta no está, contesta exactamente «No consta en los documentos».
+Además, compruébalo en el código: si una respuesta no trae ninguna cita y tampoco dice «No consta en los documentos», muestra el aviso SIN RESPALDO.">Reescribe el system prompt de consultar.py: Claude responde solo con lo que dicen los documentos, sin conocimiento general, y si la respuesta no está, contesta exactamente «No consta en los documentos».
+
+Además, compruébalo en el código: si una respuesta no trae ninguna cita y tampoco dice «No consta en los documentos», muestra el aviso SIN RESPALDO.</pre></div><div class="ac terminal"><div class="ah"><em>3</em><b>Repite las dos preguntas</b><span>Ventana 2 · Terminal</span></div><p class="an">La primera sigue llegando con su cita. La segunda responde «No consta en los documentos».</p></div><ul><li>El prompt orienta y el código comprueba: el aviso SIN RESPALDO no depende de que Claude obedezca.</li></ul></div></div><div class="foot"><span>© BlockStellart · Joan Amengual</span><span>6</span></div></div><div class="s step"><div class="box"><div class="in"><div class="label">Respuestas que enseñan de dónde salen</div><div class="head"><div class="n">04</div><div><h3>Una ficha para otro programa</h3><div class="tag">Structured outputs</div></div></div><p class="txt">Una persona lee frases y citas. Un programa necesita campos. Para eso está structured outputs, que no se puede usar en la misma petición que las citas.</p><div class="ac claude"><div class="ah"><em>1</em><b>Pide la ficha del contrato</b><span>Ventana 1 · Claude Code</span></div><pre data-copy="Crea ficha.py: extrae del contrato de mantenimiento una ficha con structured outputs, en output_config.format con un JSON Schema.
+Campos, todos obligatorios: referencia, duracion_meses, preaviso_no_prorroga_dias, cuota_mensual_euros y recargo_por_demora. Los que puedan faltar en un contrato admiten null, y su descripción dice cuándo usarlo.
+Usa el JSON solo si el stop_reason es end_turn. Con cualquier otro valor, descarta la ficha y muestra el motivo.">Crea ficha.py: extrae del contrato de mantenimiento una ficha con structured outputs, en output_config.format con un JSON Schema.
+
+Campos, todos obligatorios: referencia, duracion_meses, preaviso_no_prorroga_dias, cuota_mensual_euros y recargo_por_demora. Los que puedan faltar en un contrato admiten null, y su descripción dice cuándo usarlo.
+
+Usa el JSON solo si el stop_reason es end_turn. Con cualquier otro valor, descarta la ficha y muestra el motivo.</pre></div><div class="ac terminal"><div class="ah"><em>2</em><b>Genera la ficha</b><span>Ventana 2 · Terminal</span></div><pre data-copy="python ficha.py">python ficha.py</pre><p class="an">Comprueba los datos: 24 meses, 60 días y 1.850 euros. recargo_por_demora sale vacío (None): el esquema permite decir «no está».</p></div><ul><li>¿Por qué mirar el stop_reason? Una respuesta cortada, un rechazo o, en los modelos más recientes, schema_enforcement_failed pueden traer un JSON que no cumple el esquema.</li></ul></div></div><div class="foot"><span>© BlockStellart · Joan Amengual</span><span>7</span></div></div><script>
+(function () {
+  function copiar(texto) {
+    if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(texto);
+    const ta = document.createElement('textarea');
+    ta.value = texto; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    const ok = document.execCommand('copy'); ta.remove();
+    return ok ? Promise.resolve() : Promise.reject();
+  }
+  document.querySelectorAll('pre[data-copy]').forEach(p => {
+    const b = document.createElement('button');
+    b.className = 'copiar'; b.type = 'button'; b.textContent = 'Copiar';
+    b.addEventListener('click', () => copiar(p.dataset.copy).then(() => {
+      b.textContent = 'Copiado'; b.classList.add('ok');
+      setTimeout(() => { b.textContent = 'Copiar'; b.classList.remove('ok'); }, 1500);
+    }, () => { b.textContent = 'Error'; }));
+    p.appendChild(b);
+  });
+})();
+
+(function () {
+  let zmin = 1, fits = true;
+  document.querySelectorAll('.box').forEach(b => {
+    const inner = b.firstElementChild, over = () => inner.getBoundingClientRect().height > b.clientHeight + 0.5;
+    let z = 1;
+    while (over() && z > 0.5) { z = +(z - 0.01).toFixed(2); inner.style.zoom = z; }
+    fits = fits && !over(); zmin = Math.min(zmin, z);
+  });
+  document.body.dataset.zoom = zmin; document.body.dataset.fits = fits;
+})();
+
+(function () {
+  const ajustar = () => {
+    const ancho = document.querySelector('.s').offsetWidth;
+    document.body.style.zoom = Math.min(1, (window.innerWidth - 24) / ancho);
+  };
+  ajustar(); window.addEventListener('resize', ajustar);
+})();
+(function () {
+  const pasos = { ArrowRight: 1, ArrowDown: 1, PageDown: 1, ' ': 1, ArrowLeft: -1, ArrowUp: -1, PageUp: -1 };
+  document.addEventListener('keydown', e => {
+    if (e.metaKey || e.ctrlKey || e.altKey || e.target.closest('input, textarea, [contenteditable]')) return;
+    if (e.key === ' ' && e.target.closest('button, a')) return;
+    const ss = [...document.querySelectorAll('.s')], mitad = window.innerHeight / 2;
+    const dist = ss.map(s => { const r = s.getBoundingClientRect(); return Math.abs((r.top + r.bottom) / 2 - mitad); });
+    const actual = dist.indexOf(Math.min(...dist));
+    let destino;
+    if (e.key === 'Home') destino = 0;
+    else if (e.key === 'End') destino = ss.length - 1;
+    else if (e.key in pasos) destino = Math.max(0, Math.min(ss.length - 1, actual + pasos[e.key]));
+    else return;
+    e.preventDefault();
+    ss[destino].scrollIntoView({ block: 'center' });
+  });
+})();
+</script></body></html>
